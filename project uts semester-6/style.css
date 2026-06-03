@@ -15,7 +15,7 @@ body {
 }
 
 header {
-    background-color: #004a99; 
+    background-color: #10afdf; 
     color: white;
     padding: 40px 20px;
     text-align: center;
@@ -48,7 +48,7 @@ main {
     flex: 2;
 }
 article {
-    background: rgba(255, 255, 255, 0.95); 
+    background: rgba(150, 172, 192, 0.95); 
     padding: 25px;
     margin-bottom: 25px;
     border-radius: 12px;
@@ -61,7 +61,7 @@ article h2 {
 }
 aside {
     flex: 1;
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(222, 11, 102, 0.95);
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 8px 15px rgba(0,0,0,0.1);
@@ -72,7 +72,7 @@ aside {
     width: 150px;
     height: 150px;
     border-radius: 50%;
-    border: 5px solid #004a99;
+    border: 5px solid #c9bd10;
     margin-bottom: 15px;
     object-fit: cover;
 }
@@ -84,7 +84,7 @@ aside {
     border-bottom: 1px solid #eee;
 }
 footer {
-    background-color: #1a1a1a;
+    background-color: #0fd89f;
     color: white;
     text-align: center;
     padding: 25px;
